@@ -1,0 +1,5 @@
+server,share,principal,access,inherited
+fs01,Logs,Everyone,Read,yes
+fs01,Logs,BUILTIN\Guests,Change,no
+fs01,Drop,Authenticated Users,Write,no
+fs01,Private,Domain Admins,FullControl,no
