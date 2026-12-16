@@ -1,0 +1,47 @@
+{
+  "aces": [
+    {
+      "server": "fs01",
+      "share": "Finance",
+      "principal": "Everyone",
+      "access": "FullControl",
+      "inherited": false
+    },
+    {
+      "share": "Finance",
+      "principal": "Domain Admins",
+      "access": "FullControl",
+      "inherited": false
+    },
+    {
+      "share": "Public",
+      "principal": "ANONYMOUS LOGON",
+      "access": "Read",
+      "inherited": false
+    },
+    {
+      "share": "Public",
+      "principal": "ANONYMOUS LOGON",
+      "access": "Change",
+      "inherited": true
+    },
+    {
+      "share": "Apps",
+      "principal": "Domain Users",
+      "access": "Modify",
+      "inherited": true
+    },
+    {
+      "share": "Apps",
+      "principal": "Domain Admins",
+      "access": "Full",
+      "inherited": false
+    },
+    {
+      "share": "Finance",
+      "principal": "Everyone",
+      "access": "Read",
+      "inherited": false
+    }
+  ]
+}
